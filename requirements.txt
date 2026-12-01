@@ -1,0 +1,16 @@
+pandas
+numpy
+scipy
+scikit-learn
+torch
+shap
+statsmodels
+matplotlib
+seaborn
+plotly
+networkx
+pycountry
+pycountry_convert
+pytz
+requests
+jupyter
